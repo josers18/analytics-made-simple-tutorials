@@ -9,6 +9,8 @@
 
 ## How to run
 
+Install with `pip install faster-whisper "av<19"`. As of December 22, 2026, a plain install pulls `av` 19, which stops `example_1.py` with a `metadata_errors` error.
+
 - `example_1.py` needs the `faster_whisper` library.
 
 Python files: `python3 <file>`. Install any library named in an `import` line with `pip install`. Files that call a service need your own account and API key.
