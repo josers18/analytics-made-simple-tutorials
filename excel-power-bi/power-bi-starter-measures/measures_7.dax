@@ -1,0 +1,9 @@
+-- Analytics Made Simple (analyticsmadesimple.com)
+-- Tutorial: Power BI for beginners: how to write measures that answer your question (https://analyticsmadesimple.com/tutorials/power-bi-starter-measures/)
+-- License: MIT
+
+Net Revenue by Ship Date =
+CALCULATE (
+    [Net Revenue],
+    USERELATIONSHIP ( fact_order_lines[ship_date_key], dim_date[date_key] )
+)

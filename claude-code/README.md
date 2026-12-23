@@ -31,3 +31,12 @@ cp claude-code/02_instruction_templates/CLAUDE.md ./CLAUDE.md
 # 3. Launch the agent
 claude
 ```
+
+## Code by article
+
+- [How to ask Claude Code about your codebase before you let it change anything](https://analyticsmadesimple.com/tutorials/claude-code-talking-to-a-codebase/): [code](./claude-code-talking-to-a-codebase/)
+- [How to install Claude Code and run it for the first time](https://analyticsmadesimple.com/tutorials/claude-code-install-and-first-run/): [code](./claude-code-install-and-first-run/)
+- [How to review Claude Code's changes before you ship them](https://analyticsmadesimple.com/tutorials/claude-code-reviewing-diffs-not-shipping-blind/): [code](./claude-code-reviewing-diffs-not-shipping-blind/)
+- [How to set up Claude Cowork and run your first file task](https://analyticsmadesimple.com/tutorials/claude-cowork-setup-first-file-task/): [code](./claude-cowork-setup-first-file-task/)
+- [How to use slash commands in Claude Code](https://analyticsmadesimple.com/tutorials/claude-code-slash-commands-patterns/): [code](./claude-code-slash-commands-patterns/)
+- [What are Claude Code skills, and how do you add and use them?](https://analyticsmadesimple.com/tutorials/claude-code-skills-add-and-use/): [code](./claude-code-skills-add-and-use/)

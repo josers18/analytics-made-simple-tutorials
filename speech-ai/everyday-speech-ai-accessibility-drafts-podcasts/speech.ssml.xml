@@ -1,0 +1,5 @@
+<speak>
+  Today we query the data with <sub alias="sequel">SQL</sub>.
+  <break time="250ms"/>
+  Then we load it into <sub alias="A W S">AWS</sub>.
+</speak>

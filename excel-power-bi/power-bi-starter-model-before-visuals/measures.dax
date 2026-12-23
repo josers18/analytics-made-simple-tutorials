@@ -1,0 +1,6 @@
+-- Analytics Made Simple (analyticsmadesimple.com)
+-- Tutorial: Power BI for beginners: build the data model before the charts (https://analyticsmadesimple.com/tutorials/power-bi-starter-model-before-visuals/)
+-- License: MIT
+
+Net Revenue =
+SUM ( fact_order_lines[net_amount] )

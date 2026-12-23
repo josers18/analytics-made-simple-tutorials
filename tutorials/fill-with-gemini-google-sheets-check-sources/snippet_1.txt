@@ -1,0 +1,1 @@
+=AI("Headquarters city of this company. City name only.", A2)

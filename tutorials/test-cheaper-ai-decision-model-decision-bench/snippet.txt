@@ -1,0 +1,12 @@
+Columns: A case, B right answer, C model's answer, D model's confidence (0 to 1)
+
+E2 (copy down):          =IF(C2=B2, 1, 0)                      1 if right, 0 if wrong
+
+Accuracy:                =AVERAGE(E2:E301)
+Margin of error (95%):   =1.96*SQRT(G2*(1-G2)/COUNT(E2:E301))    G2 holds the accuracy
+
+Handled share at 0.9:    =COUNTIF(D2:D301, ">=0.9")/COUNT(D2:D301)
+Accuracy when handled:   =AVERAGEIFS(E2:E301, D2:D301, ">=0.9")
+Wrong among handled:     =COUNTIFS(D2:D301, ">=0.9", E2:E301, 0)
+
+Cost per 1,000:          =price_per_million_tokens * average_tokens_per_case / 1000

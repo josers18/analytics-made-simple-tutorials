@@ -1,0 +1,5 @@
+Avg Order Value =
+VAR Revenue = [Net Revenue]
+VAR OrderCount = [Orders]
+RETURN
+    DIVIDE ( Revenue, OrderCount )

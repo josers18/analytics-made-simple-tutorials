@@ -1,0 +1,8 @@
+as_of_date: "2026-03-31"
+lookback_days: 90
+churn_gap_days: 28
+min_tenure_days: 14
+segments:
+  - smb
+  - midmarket
+  - enterprise

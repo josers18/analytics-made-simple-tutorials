@@ -15,3 +15,13 @@
 - [What are LoRA and QLoRA, and how do they make fine-tuning cheaper?](https://analyticsmadesimple.com/tutorials/lora-and-qlora-demystified-rank-alpha-quantization/): [walkthrough](./08_lora_parameter_audit.md), [`08_lora_parameter_audit.py`](./08_lora_parameter_audit.py)
 - [How to prepare a dataset for fine-tuning an AI model](https://analyticsmadesimple.com/tutorials/preparing-instruction-datasets-alpaca-sharegpt-formatting/): [walkthrough](./09_prepare_dataset.md), [`09_prepare_dataset.py`](./09_prepare_dataset.py), [`09_train_step.py`](./09_train_step.py)
 - [When you don't need LlamaIndex: simpler ways to build AI document search](https://analyticsmadesimple.com/tutorials/when-plain-scripts-or-product-rag-ui-is-enough/): [walkthrough](./10_simplest_search_setup.md), [`10_simplest_search_setup.py`](./10_simplest_search_setup.py)
+
+## Code by article
+
+- [How to combine meaning search and keyword search for better AI document search](https://analyticsmadesimple.com/tutorials/embedding-models-for-rag-dense-sparse-hybrid/): [code](./embedding-models-for-rag-dense-sparse-hybrid/)
+- [How to give an AI coding assistant the right files and context](https://analyticsmadesimple.com/tutorials/context-packing-repos-files-and-memory/): [code](./context-packing-repos-files-and-memory/)
+- [How to install LlamaIndex and build a script that answers questions about your files](https://analyticsmadesimple.com/tutorials/install-llamaindex-first-ask-my-folder-path/): [code](./install-llamaindex-first-ask-my-folder-path/)
+- [How to keep an AI agent from running away, leaking secrets, or deleting files](https://analyticsmadesimple.com/tutorials/safety-runaway-loops-secrets-and-destructive-commands/): [code](./safety-runaway-loops-secrets-and-destructive-commands/)
+- [How to make an AI agent ask before it runs commands on your computer](https://analyticsmadesimple.com/tutorials/tools-permissions-and-approve-before-it-runs/): [code](./tools-permissions-and-approve-before-it-runs/)
+- [What Is LlamaIndex? The Data Framework for Connecting LLMs to Your Files](https://analyticsmadesimple.com/tutorials/what-llamaindex-is-data-framework-not-a-chatbot/): [code](./what-llamaindex-is-data-framework-not-a-chatbot/)
+- [What is RAG? How AI answers questions from your own documents](https://analyticsmadesimple.com/tutorials/rag-in-one-picture-retrieve-then-answer/): [code](./rag-in-one-picture-retrieve-then-answer/)

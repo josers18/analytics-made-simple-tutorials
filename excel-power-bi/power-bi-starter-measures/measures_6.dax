@@ -1,0 +1,24 @@
+-- Analytics Made Simple (analyticsmadesimple.com)
+-- Tutorial: Power BI for beginners: how to write measures that answer your question (https://analyticsmadesimple.com/tutorials/power-bi-starter-measures/)
+-- License: MIT
+
+Net Revenue =
+SUM ( fact_order_lines[net_amount] )
+
+Units =
+SUM ( fact_order_lines[quantity] )
+
+Orders =
+DISTINCTCOUNT ( fact_order_lines[order_id] )
+
+Avg Order Value =
+DIVIDE ( [Net Revenue], [Orders] )
+
+Net Revenue Stationery =
+CALCULATE (
+    [Net Revenue],
+    dim_product[category] = "Stationery"
+)
+
+Stationery Revenue Share =
+DIVIDE ( [Net Revenue Stationery], [Net Revenue] )

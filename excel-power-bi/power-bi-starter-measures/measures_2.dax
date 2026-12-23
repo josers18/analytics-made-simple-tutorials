@@ -1,0 +1,6 @@
+-- Analytics Made Simple (analyticsmadesimple.com)
+-- Tutorial: Power BI for beginners: how to write measures that answer your question (https://analyticsmadesimple.com/tutorials/power-bi-starter-measures/)
+-- License: MIT
+
+Orders =
+DISTINCTCOUNT ( fact_order_lines[order_id] )

@@ -1,0 +1,2 @@
+=COUNTIF(E2:E201, "Yes")      checked rows that matched
+=COUNTA(E2:E201)              rows checked so far

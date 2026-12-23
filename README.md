@@ -90,3 +90,21 @@ This repository is licensed under the [MIT License](./LICENSE). All code, schema
 - [`open-models/`](./open-models/): Choosing and checking open AI models
 - [`vector-search/`](./vector-search/): Vector databases and search
 - [`excel-power-bi/`](./excel-power-bi/): Excel formulas and Power BI measures
+- [`ai-video/`](./ai-video/)
+- [`airflow/`](./airflow/)
+- [`analytics-foundations/`](./analytics-foundations/)
+- [`automation/`](./automation/)
+- [`customer-analytics/`](./customer-analytics/)
+- [`data-pipelines/`](./data-pipelines/)
+- [`data-quality/`](./data-quality/)
+- [`data-stewardship/`](./data-stewardship/)
+- [`data-viz/`](./data-viz/)
+- [`dbt/`](./dbt/)
+- [`document-ai/`](./document-ai/)
+- [`finance-analytics/`](./finance-analytics/)
+- [`geospatial/`](./geospatial/)
+- [`inclusive-data/`](./inclusive-data/)
+- [`speech-ai/`](./speech-ai/)
+- [`spreadsheets/`](./spreadsheets/)
+- [`statistics/`](./statistics/)
+- [`tutorials/`](./tutorials/)

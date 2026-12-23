@@ -10,3 +10,12 @@ Official companion for the [ChatGPT series](https://analyticsmadesimple.com/seri
 | Custom GPT action | An example OpenAPI file. The host is `example.com` | [04_custom_gpt_action_openapi_schema.json](./04_custom_gpt_action_openapi_schema.json) |
 | OpenAI Python call | `openai` SDK, JSON schema, live completion | [05_openai_chat_completion.py](./05_openai_chat_completion.py) |
 | Five-row groupby | Local pandas notebook, not Code Interpreter | [chatgpt_data_analysis_cookbook.ipynb](./chatgpt_data_analysis_cookbook.ipynb) |
+
+## Code by article
+
+- [Git-friendly habits for beginners](https://analyticsmadesimple.com/tutorials/chatgpt-codex-git-friendly-habits-beginners/): [code](./chatgpt-codex-git-friendly-habits-beginners/)
+- [How to explore a code project safely with ChatGPT Codex before changing it](https://analyticsmadesimple.com/tutorials/chatgpt-codex-exploring-repo-safely/): [code](./chatgpt-codex-exploring-repo-safely/)
+- [How to give ChatGPT Work its first task and approve each step](https://analyticsmadesimple.com/tutorials/chatgpt-work-first-agentic-task-approvals/): [code](./chatgpt-work-first-agentic-task-approvals/)
+- [How to start your first coding project with ChatGPT Codex](https://analyticsmadesimple.com/tutorials/chatgpt-codex-open-coding-first-project/): [code](./chatgpt-codex-open-coding-first-project/)
+- [When do you need the ChatGPT API instead of a ChatGPT subscription?](https://analyticsmadesimple.com/tutorials/chatgpt-api-and-builders-tools-light/): [code](./chatgpt-api-and-builders-tools-light/)
+- [Why passing tests don't prove ChatGPT Codex got the code right](https://analyticsmadesimple.com/tutorials/chatgpt-codex-review-tests-green-checkmarks/): [code](./chatgpt-codex-review-tests-green-checkmarks/)
