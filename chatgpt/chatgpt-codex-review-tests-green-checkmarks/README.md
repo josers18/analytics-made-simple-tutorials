@@ -1,6 +1,6 @@
-# Why passing tests don't prove ChatGPT Codex got the code right
+# How to check the tests ChatGPT Codex writes before you accept a fix
 
-> Companion code for [Why passing tests don't prove ChatGPT Codex got the code right](https://analyticsmadesimple.com/tutorials/chatgpt-codex-review-tests-green-checkmarks/) on Analytics Made Simple.
+> Companion code for [How to check the tests ChatGPT Codex writes before you accept a fix](https://analyticsmadesimple.com/tutorials/chatgpt-codex-review-tests-green-checkmarks/) on Analytics Made Simple.
 
 ## Files
 
@@ -88,4 +88,4 @@ A line that starts with a minus was removed and a line with a plus was added. He
 
 ---
 
-Full explanation: [Why passing tests don't prove ChatGPT Codex got the code right](https://analyticsmadesimple.com/tutorials/chatgpt-codex-review-tests-green-checkmarks/)
+Full explanation: [How to check the tests ChatGPT Codex writes before you accept a fix](https://analyticsmadesimple.com/tutorials/chatgpt-codex-review-tests-green-checkmarks/)

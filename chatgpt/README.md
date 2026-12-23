@@ -18,4 +18,4 @@ Official companion for the [ChatGPT series](https://analyticsmadesimple.com/seri
 - [How to give ChatGPT Work its first task and approve each step](https://analyticsmadesimple.com/tutorials/chatgpt-work-first-agentic-task-approvals/): [code](./chatgpt-work-first-agentic-task-approvals/)
 - [How to start your first coding project with ChatGPT Codex](https://analyticsmadesimple.com/tutorials/chatgpt-codex-open-coding-first-project/): [code](./chatgpt-codex-open-coding-first-project/)
 - [When do you need the ChatGPT API instead of a ChatGPT subscription?](https://analyticsmadesimple.com/tutorials/chatgpt-api-and-builders-tools-light/): [code](./chatgpt-api-and-builders-tools-light/)
-- [Why passing tests don't prove ChatGPT Codex got the code right](https://analyticsmadesimple.com/tutorials/chatgpt-codex-review-tests-green-checkmarks/): [code](./chatgpt-codex-review-tests-green-checkmarks/)
+- [How to check the tests ChatGPT Codex writes before you accept a fix](https://analyticsmadesimple.com/tutorials/chatgpt-codex-review-tests-green-checkmarks/): [code](./chatgpt-codex-review-tests-green-checkmarks/)

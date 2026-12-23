@@ -1,5 +1,5 @@
 # Analytics Made Simple (analyticsmadesimple.com)
-# Tutorial: Why passing tests don't prove ChatGPT Codex got the code right (https://analyticsmadesimple.com/tutorials/chatgpt-codex-review-tests-green-checkmarks/)
+# Tutorial: How to check the tests ChatGPT Codex writes before you accept a fix (https://analyticsmadesimple.com/tutorials/chatgpt-codex-review-tests-green-checkmarks/)
 # License: MIT
 
 # The old version: counts every order in the month

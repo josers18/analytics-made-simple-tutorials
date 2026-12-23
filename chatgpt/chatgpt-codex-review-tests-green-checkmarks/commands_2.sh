@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Analytics Made Simple (analyticsmadesimple.com)
-# Tutorial: Why passing tests don't prove ChatGPT Codex got the code right (https://analyticsmadesimple.com/tutorials/chatgpt-codex-review-tests-green-checkmarks/)
+# Tutorial: How to check the tests ChatGPT Codex writes before you accept a fix (https://analyticsmadesimple.com/tutorials/chatgpt-codex-review-tests-green-checkmarks/)
 # License: MIT
 
 # Reference commands. Read them and copy one at a time; this file does not run as a whole.
