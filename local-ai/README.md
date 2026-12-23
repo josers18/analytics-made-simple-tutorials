@@ -24,3 +24,7 @@ Companion code for [Analytics Made Simple](https://analyticsmadesimple.com) tuto
 - [What is llama.cpp? A free program that runs AI models on your computer](https://analyticsmadesimple.com/tutorials/what-llamacpp-is-and-is-not-an-ai-company/): [code](./what-llamacpp-is-and-is-not-an-ai-company/)
 - [Why run an AI model on your own computer? Privacy, cost, and offline use](https://analyticsmadesimple.com/tutorials/why-run-a-model-locally/): [code](./why-run-a-model-locally/)
 - [Will an AI model run on your laptop? Memory, graphics chips, and heat explained](https://analyticsmadesimple.com/tutorials/open-models-hardware-ram-gpu-heat-battery/): [code](./open-models-hardware-ram-gpu-heat-battery/)
+- [How to add a ChatGPT-style chat window to llama.cpp with Open WebUI](https://analyticsmadesimple.com/tutorials/frontends-that-wrap-llama-cpp/): [code](./frontends-that-wrap-llama-cpp/)
+- [How to make llama.cpp run faster on your computer](https://analyticsmadesimple.com/tutorials/context-size-threads-and-why-is-this-slow/): [code](./context-size-threads-and-why-is-this-slow/)
+- [How to run your first AI model with llama.cpp](https://analyticsmadesimple.com/tutorials/loading-a-gguf-model-and-first-reply/): [code](./loading-a-gguf-model-and-first-reply/)
+- [What is the easiest way to install llama.cpp on your computer?](https://analyticsmadesimple.com/tutorials/install-paths-for-normal-people-and-when-to-stop/): [code](./install-paths-for-normal-people-and-when-to-stop/)

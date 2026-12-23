@@ -25,3 +25,7 @@
 - [How to make an AI agent ask before it runs commands on your computer](https://analyticsmadesimple.com/tutorials/tools-permissions-and-approve-before-it-runs/): [code](./tools-permissions-and-approve-before-it-runs/)
 - [What Is LlamaIndex? The Data Framework for Connecting LLMs to Your Files](https://analyticsmadesimple.com/tutorials/what-llamaindex-is-data-framework-not-a-chatbot/): [code](./what-llamaindex-is-data-framework-not-a-chatbot/)
 - [What is RAG? How AI answers questions from your own documents](https://analyticsmadesimple.com/tutorials/rag-in-one-picture-retrieve-then-answer/): [code](./rag-in-one-picture-retrieve-then-answer/)
+- [How do LlamaIndex agents answer questions that need documents, databases, and math?](https://analyticsmadesimple.com/tutorials/llamaindex-agents-and-tools-light/): [code](./llamaindex-agents-and-tools-light/)
+- [How to turn complex PDFs and tables into clean data with LlamaParse](https://analyticsmadesimple.com/tutorials/simple-pipeline-for-pdfs-and-notes-llamaindex/): [code](./simple-pipeline-for-pdfs-and-notes-llamaindex/)
+- [How LlamaIndex organizes your documents into nodes, indexes, and query engines](https://analyticsmadesimple.com/tutorials/documents-indexes-query-engines-in-human-words/): [code](./documents-indexes-query-engines-in-human-words/)
+- [What is Rattle, Anthropic's language for proving that AI-written code is correct?](https://analyticsmadesimple.com/tutorials/anthropic-rattle-language-proved-correct-ai-code/): [code](./anthropic-rattle-language-proved-correct-ai-code/)

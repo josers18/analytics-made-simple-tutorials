@@ -43,3 +43,6 @@ Companion code for [Analytics Made Simple](https://analyticsmadesimple.com) tuto
 - [When ChatGPT or Claude is easier than running your own AI model](https://analyticsmadesimple.com/tutorials/when-closed-chat-is-simply-easier/): [code](./when-closed-chat-is-simply-easier/)
 - [When to choose Qwen over Claude, ChatGPT, or Llama](https://analyticsmadesimple.com/tutorials/when-qwen-fits-vs-claude-chatgpt-llama/): [code](./when-qwen-fits-vs-claude-chatgpt-llama/)
 - [Will an AI model run on my laptop? Model size and quantization explained](https://analyticsmadesimple.com/tutorials/open-models-size-quantization-laptop/): [code](./open-models-size-quantization-laptop/)
+- [Why your team should standardize on one open AI model, like Qwen or Llama](https://analyticsmadesimple.com/tutorials/picking-one-default-open-model-stack/): [code](./picking-one-default-open-model-stack/)
+- [Small Models That Actually Run Offline](https://analyticsmadesimple.com/tutorials/small-models-that-actually-run-offline/): [code](./small-models-that-actually-run-offline/)
+- [Where should you run an AI model from Hugging Face?](https://analyticsmadesimple.com/tutorials/hugging-face-inference-paths-serverless-dedicated-local/): [code](./hugging-face-inference-paths-serverless-dedicated-local/)

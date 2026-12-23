@@ -1,0 +1,29 @@
+# Analytics Made Simple (analyticsmadesimple.com)
+# Tutorial: How to add a ChatGPT-style chat window to llama.cpp with Open WebUI (https://analyticsmadesimple.com/tutorials/frontends-that-wrap-llama-cpp/)
+# License: MIT
+
+# docker-compose.yml for Open WebUI connected to local llama-server
+services:
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:main
+    container_name: open-webui
+    restart: unless-stopped
+    ports:
+      - "3000:8080"
+    environment:
+      # Point to host machine llama-server instance
+      - OPENAI_API_BASE_URL=http://host.docker.internal:8080/v1
+      - OPENAI_API_KEY=not-needed
+      # Disable external telemetry and cloud phone-home
+      - SCARF_NO_ANALYTICS=true
+      - DO_NOT_TRACK=true
+      # Keep web search off for strict offline use (it is off by default)
+      - ENABLE_WEB_SEARCH=false
+    extra_hosts:
+      # Enable Linux containers to resolve host machine IP
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - open-webui-data:/app/backend/data
+
+volumes:
+  open-webui-data:

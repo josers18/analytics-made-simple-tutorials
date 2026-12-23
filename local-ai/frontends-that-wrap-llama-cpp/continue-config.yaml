@@ -1,0 +1,17 @@
+# Analytics Made Simple (analyticsmadesimple.com)
+# Tutorial: How to add a ChatGPT-style chat window to llama.cpp with Open WebUI (https://analyticsmadesimple.com/tutorials/frontends-that-wrap-llama-cpp/)
+# License: MIT
+
+# ~/.continue/config.yaml
+name: Local assistant
+version: 1.0.0
+schema: v1
+models:
+  - name: Local Qwen3.5 9B
+    provider: openai
+    model: local-assistant
+    apiBase: http://localhost:8080/v1
+    roles:
+      - chat
+      - edit
+      - autocomplete
