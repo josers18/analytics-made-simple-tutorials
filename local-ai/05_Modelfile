@@ -1,0 +1,18 @@
+# Analytics Made Simple (analyticsmadesimple.com)
+# Tutorial: How do you save and share an AI model after fine-tuning it? (https://analyticsmadesimple.com/tutorials/exporting-and-deployment-gguf-ollama-vllm-hugging-face/)
+# License: MIT
+
+# Modelfile
+FROM ./export/gguf/your-model.Q4_K_M.gguf   # use the exact .gguf name Unsloth wrote
+
+PARAMETER temperature 0.2
+PARAMETER stop "<|end_of_text|>"
+
+# Use the same prompt layout the model was trained on (Alpaca, in this series)
+TEMPLATE """Below is an instruction that describes a task. Write a response that appropriately completes the request.
+
+### Instruction:
+{{ .Prompt }}
+
+### Response:
+"""

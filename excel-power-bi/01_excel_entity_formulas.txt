@@ -1,0 +1,16 @@
+=ENTITY("Dog", "Name","Bailey", "Age",3, "Favorite treats",{"Biscuits","Pig ears","Frozen bones"})
+
+=ENTITY(A2, "Region",B2, "Currency",C2, "Owner",D2, "Credit limit",E2)
+
+=ENTITY(B2, A2:A4, B2:B4)
+
+=Customers[#Entities]
+
+=XLOOKUP("Northwind Traders", Customers[Customer], Customers[#Entities])
+
+=A2.SetFields("Team","Research").SetEntityText("Ada Lovelace")
+
+=FILTER(A2#, A2#.HasField("Discount"))
+
+=FORMATNUMBER(1234.5, "$#,##0.00")      shows $1,234.50 and is still a number
+=TEXT(1234.5, "$#,##0.00")              shows $1,234.50 but is text, so SUM skips it

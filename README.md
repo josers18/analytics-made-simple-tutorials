@@ -83,3 +83,10 @@ jupyter lab
 ## License
 
 This repository is licensed under the [MIT License](./LICENSE). All code, schemas, and queries are free to use in personal, educational, and commercial projects.
+
+## More modules
+
+- [`local-ai/`](./local-ai/): Running AI models on your own computer
+- [`open-models/`](./open-models/): Choosing and checking open AI models
+- [`vector-search/`](./vector-search/): Vector databases and search
+- [`excel-power-bi/`](./excel-power-bi/): Excel formulas and Power BI measures

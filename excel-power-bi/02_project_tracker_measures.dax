@@ -1,0 +1,28 @@
+-- Analytics Made Simple (analyticsmadesimple.com)
+-- Tutorial: How to build a project tracker in Power BI with the new Gantt chart and trend cards (https://analyticsmadesimple.com/tutorials/power-bi-gantt-chart-project-tracker-trend-cards/)
+-- License: MIT
+
+Start date = MIN ( Tasks[Start] )
+
+End date =
+IF (
+    MIN ( Tasks[Start] ) = MAX ( Tasks[End] ),
+    BLANK (),
+    MAX ( Tasks[End] )
+)
+
+Progress =
+DIVIDE (
+    SUMX ( Tasks, Tasks[Done] * ( DATEDIFF ( Tasks[Start], Tasks[End], DAY ) + 1 ) ),
+    SUMX ( Tasks, DATEDIFF ( Tasks[Start], Tasks[End], DAY ) + 1 )
+)
+
+Latest progress =
+VAR LastWeek = MAX ( History[Week] )
+RETURN
+    CALCULATE ( MAX ( History[Progress] ), History[Week] = LastWeek )
+
+Late tasks =
+COUNTROWS (
+    FILTER ( Tasks, Tasks[End] < TODAY () && Tasks[Done] < 1 )
+) + 0
