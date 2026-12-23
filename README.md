@@ -16,7 +16,7 @@ This repository provides **runnable code scripts**, **visual Markdown walkthroug
 analytics-made-simple-tutorials/
 ├── sql/                   # 14-Part SQL curriculum, schemas, and queries
 ├── python/                # Pandas data manipulation, typing, and grain checks
-├── chatgpt/               # OpenAI ChatGPT, Codex sandboxes, and Custom GPTs
+├── chatgpt/               # OpenAI ChatGPT, Codex sandboxes, and an example OpenAPI schema
 ├── gemini/                # Google Gemini SDK, AI Studio, CLI & Workspace
 ├── grok/                  # xAI Grok REST API, Grok Build CLI & Imagine prompts
 ├── claude-code/           # Claude Code terminal agent workflows & prompts

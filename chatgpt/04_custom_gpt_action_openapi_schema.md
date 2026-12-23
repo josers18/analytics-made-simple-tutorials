@@ -3,7 +3,9 @@
 > **Official Companion Guide for [Analytics Made Simple: Custom GPTs Tutorial](https://analyticsmadesimple.com/series/chatgpt/)**
 > Raw Schema: [`04_custom_gpt_action_openapi_schema.json`](./04_custom_gpt_action_openapi_schema.json)
 
-This is the shape of a Custom GPT Action. The server URL is `https://example.com/v1` on purpose. Analytics Made Simple does not host this API. Point `servers[0].url` at an API you actually run before you ship the action.
+**Update, December 22, 2026:** [OpenAI retired Custom GPTs on December 11, 2026](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq), and custom actions do not carry over to plugins. Keep this file as an example of an OpenAPI schema.
+
+This was the shape of a Custom GPT Action. The server URL is `https://example.com/v1` on purpose. Analytics Made Simple does not host this API. Point `servers[0].url` at an API you actually run before you ship the action.
 
 ---
 
